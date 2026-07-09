@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "181043526642",
+    "project_id": "ejemplologin-c34ac",
+    "storage_bucket": "ejemplologin-c34ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181043526642:android:911e06575a5d1735e8c96b",
+        "android_client_info": {
+          "package_name": "beltran.angel.practicaautenticacion_beltranangel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "181043526642-qcdo5lf2kd9s36v89hd8c2p2i3ftp384.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC8Q4DsbNIt1BCpcHXdf_ENkeY3TELVdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "181043526642-qcdo5lf2kd9s36v89hd8c2p2i3ftp384.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181043526642:android:252c495910e1be8ce8c96b",
+        "android_client_info": {
+          "package_name": "com.angelbeltran.authfirebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "181043526642-qcdo5lf2kd9s36v89hd8c2p2i3ftp384.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC8Q4DsbNIt1BCpcHXdf_ENkeY3TELVdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "181043526642-qcdo5lf2kd9s36v89hd8c2p2i3ftp384.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
